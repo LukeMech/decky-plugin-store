@@ -9,9 +9,6 @@ repo = "moi952/decky-quick-tab"
 [[github]]
 repo = "LukeMech/youtube-music-for-steam-arm64"
 
-# [[github]]
-# repo = "josejuanlr98/youtube-music-for-steam"
-
 [[github]]
 repo = "Ciphay/Decky-File-Manager"
 
